@@ -8,11 +8,11 @@
 **Desenvolvedor front-end na [Manghá Agência](https://mangha.com.br) e estudante de Engenharia de Software**<br>
 📍 Cajamar, SP
 
-Crio landing pages e interfaces responsivas com HTML, CSS, JavaScript e React. Também programo em Python e faço o versionamento dos projetos com Git.
+Crio software para web: sites institucionais, landing pages, interfaces, aplicações e apps, com React, React Native, TypeScript e JavaScript. No back-end, uso Python e Node.js, com APIs REST, integrações entre sistemas e bancos de dados SQL.
 
-Tenho visão de design, marketing e copywriting, e isso me ajuda a criar páginas bonitas, claras e pensadas para converter.
+Trabalho com Git, testes automatizados e CI/CD. Também tenho visão de design, marketing e copywriting, o que me ajuda a entender o cliente e o negócio.
 
-Gosto bastante de front-end e de mexer com IA, e estou sempre atrás de novas tecnologias, como o Astro.
+Tenho muita curiosidade por agentes de IA e estou sempre buscando novidades na área. Uso agentes no meu desenvolvimento, com contexto, memória e ferramentas conectadas por MCP, e reviso o que eles geram antes de publicar. Também acompanho novas tecnologias para web, como o Astro.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/guilhermerubimvieira/)
 [![E-mail](https://img.shields.io/badge/E--mail-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermerubimvieira@gmail.com)
@@ -42,6 +42,7 @@ Resta 1 unidade e duas pessoas compram no mesmo instante: só uma leva. A loja t
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
