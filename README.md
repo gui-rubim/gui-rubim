@@ -1,81 +1,71 @@
-# Olá 👋, eu sou o Guilherme Rubim
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="banner-parado.svg">
+  <img src="banner.svg" width="100%" alt="Guilherme Rubim: front-end, back-end e design">
+</picture>
 
-🎓 **Software Engineering Student  | Java & Spring Boot**  
-🇧🇷 Brasil
+# Oi, eu sou o Guilherme 👋
 
-Estou construindo minha base em **desenvolvimento backend**, aprendendo na prática com **APIs REST**, **orientação a objetos e banco de dados**.
-Focado em escrever **código limpo**, **bem estruturado** e que resolve **problemas reais**.
-Também trago um diferencial: visão de **design**, **comunicação e produto** — o que me ajuda a pensar além do código.
+**Desenvolvedor front-end na [Manghá Agência](https://mangha.com.br) (estágio) e estudante de Engenharia de Software**
+📍 Cajamar, SP
 
----
+No trabalho, crio landing pages e interfaces responsivas com HTML, CSS, JavaScript e React, e apoio em performance, SEO técnico e experiência do usuário. Nos estudos, meu foco é back-end: APIs REST, orientação a objetos e banco de dados, com Java e Spring Boot.
 
-## 🌐 Redes sociais
+Também tenho base em design, copywriting e edição de vídeo, o que me ajuda a pensar no produto além do código.
 
-<p align="left">
-  <a href="https://github.com/gui-rubim">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/SEU_@">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/guilhermerubimvieira/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/guilhermerubimvieira/)
+[![E-mail](https://img.shields.io/badge/E--mail-240815?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermerubimvieira@gmail.com)
 
----
+## Projeto em destaque
 
-## 🧠 O que eu faço
+### [CrônicaX](https://github.com/gui-rubim/Ecommerce-CronicaX): loja online que não vende o que não tem
 
--   ☕ Desenvolvimento backend com Java & Spring Boot
--   🧩 Programação orientada a objetos (herança, polimorfismo)
--   🌐 Interfaces web com HTML & CSS
--   🔍 Resolução de problemas com lógica de programação
--   📊 Automação e organização com Excel
--   🎨 Visão de produto com design, copywriting & edição de vídeo
+[![Página inicial da CrônicaX](https://raw.githubusercontent.com/gui-rubim/Ecommerce-CronicaX/main/docs/loja.webp)](https://cronicax.unaux.com)
 
----
+Resta 1 unidade e duas pessoas compram no mesmo instante: só uma leva. A loja tem carrinho, reserva de estoque, pagamento simulado e painel de administração.
 
-## 🛠️ Tech Stack
+- Testes com 50 compradores simultâneos para 10 unidades: 10 pedidos e 40 recusas
+- Pagamento atrasado, repetido e estornado tratados como em um provedor real
+- Testes e publicação automáticos a cada envio
 
-### Frontend
+**Feita com** PHP, Laravel, MariaDB, React, TypeScript, Docker e GitHub Actions
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
+**[Abrir a loja](https://cronicax.unaux.com)** (entra com um clique, sem cadastro) · **[Ver o código](https://github.com/gui-rubim/Ecommerce-CronicaX)** · **[Como o estoque funciona](https://github.com/gui-rubim/Ecommerce-CronicaX/blob/main/docs/estoque-e-pagamento.md)**
 
-### Backend
+## Tecnologias
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+**Front-end**
 
-### DevOps & Tools
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Arch](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff&style=for-the-badge)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+**Back-end**
 
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
-## 📊 GitHub Stats
+**Banco de dados**
 
-<p align="left">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gui-rubim&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gui-rubim&theme=tokyonight" />
-</p>
+![SQL](https://img.shields.io/badge/SQL-5B1531?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
----
+**Ferramentas**
 
-## 🚀 Filosofia
-
-> _"Todo erro de compilação, todo bug sem solução e toda documentação confusa.  
-> Não me travam — me ensinam e me tornam mais tolerante a problemas."_
-
-
----
-
-⭐ Se você gosta do meu trabalho, considere adicionar um repositório aos seus favoritos.  
-🤝 Sempre aberto a colaborações. parcerias e ideias inovadoras
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
