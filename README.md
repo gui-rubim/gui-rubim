@@ -5,7 +5,7 @@
 
 # Oi, eu sou o Guilherme 👋
 
-**Desenvolvedor front-end na [Manghá Agência](https://mangha.com.br) (estágio) e estudante de Engenharia de Software**
+**Desenvolvedor front-end na [Manghá Agência](https://mangha.com.br) (estágio) e estudante de Engenharia de Software**<br>
 📍 Cajamar, SP
 
 No trabalho, crio landing pages e interfaces responsivas com HTML, CSS, JavaScript e React, e apoio em performance, SEO técnico e experiência do usuário. Nos estudos, meu foco é back-end: APIs REST, orientação a objetos e banco de dados, com Java e Spring Boot.
@@ -13,13 +13,13 @@ No trabalho, crio landing pages e interfaces responsivas com HTML, CSS, JavaScri
 Também tenho base em design, copywriting e edição de vídeo, o que me ajuda a pensar no produto além do código.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/guilhermerubimvieira/)
-[![E-mail](https://img.shields.io/badge/E--mail-240815?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermerubimvieira@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermerubimvieira@gmail.com)
 
-## Projeto em destaque
+## Projeto
 
 ### [CrônicaX](https://github.com/gui-rubim/Ecommerce-CronicaX): loja online que não vende o que não tem
 
-[![Página inicial da CrônicaX](https://raw.githubusercontent.com/gui-rubim/Ecommerce-CronicaX/main/docs/loja.webp)](https://cronicax.unaux.com)
+<a href="https://cronicax.unaux.com"><img src="https://raw.githubusercontent.com/gui-rubim/Ecommerce-CronicaX/main/docs/loja.webp" width="420" alt="Página inicial da CrônicaX"></a>
 
 Resta 1 unidade e duas pessoas compram no mesmo instante: só uma leva. A loja tem carrinho, reserva de estoque, pagamento simulado e painel de administração.
 
@@ -59,7 +59,7 @@ Resta 1 unidade e duas pessoas compram no mesmo instante: só uma leva. A loja t
 
 **Banco de dados**
 
-![SQL](https://img.shields.io/badge/SQL-5B1531?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-57606A?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
