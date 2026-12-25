@@ -8,9 +8,11 @@
 **Desenvolvedor front-end na [Manghá Agência](https://mangha.com.br) e estudante de Engenharia de Software**<br>
 📍 Cajamar, SP
 
-Crio landing pages e interfaces responsivas com React, JavaScript, HTML e CSS, com um olhar de design e atenção a performance, SEO técnico e experiência do usuário.
+Crio landing pages e interfaces responsivas com HTML, CSS, JavaScript e React. Também programo em Python e faço o versionamento dos projetos com Git.
 
-Também gosto do back-end para web, com Python, Node.js e Go. Curto entender o caminho inteiro, da tela até o banco de dados.
+Tenho visão de design, marketing e copywriting, e isso me ajuda a criar páginas bonitas, claras e pensadas para converter.
+
+Gosto bastante de front-end e de mexer com IA, e estou sempre atrás de novas tecnologias, como o Astro.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/guilhermerubimvieira/)
 [![E-mail](https://img.shields.io/badge/E--mail-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermerubimvieira@gmail.com)
