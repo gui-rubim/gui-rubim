@@ -5,12 +5,12 @@
 
 # Oi, eu sou o Guilherme 👋
 
-**Desenvolvedor front-end na [Manghá Agência](https://mangha.com.br) (estágio) e estudante de Engenharia de Software**<br>
+**Desenvolvedor front-end na [Manghá Agência](https://mangha.com.br) e estudante de Engenharia de Software**<br>
 📍 Cajamar, SP
 
-No trabalho, crio landing pages e interfaces responsivas com HTML, CSS, JavaScript e React, e apoio em performance, SEO técnico e experiência do usuário. Nos estudos, meu foco é back-end: APIs REST, orientação a objetos e banco de dados, com Java e Spring Boot.
+Crio landing pages e interfaces responsivas com React, JavaScript, HTML e CSS, com um olhar de design e atenção a performance, SEO técnico e experiência do usuário.
 
-Também tenho base em design, copywriting e edição de vídeo, o que me ajuda a pensar no produto além do código.
+Também gosto do back-end para web, com Python, Node.js e Go. Curto entender o caminho inteiro, da tela até o banco de dados.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/guilhermerubimvieira/)
 [![E-mail](https://img.shields.io/badge/E--mail-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermerubimvieira@gmail.com)
@@ -48,14 +48,14 @@ Resta 1 unidade e duas pessoas compram no mesmo instante: só uma leva. A loja t
 
 **Back-end**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
 **Banco de dados**
 
