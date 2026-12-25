@@ -19,7 +19,7 @@ Tenho muita curiosidade por agentes de IA e estou sempre buscando novidades na �
 
 ## Projeto
 
-### [CrônicaX](https://github.com/gui-rubim/Ecommerce-CronicaX): loja online que não vende o que não tem
+### [CrônicaX](https://github.com/gui-rubim/Ecommerce-CronicaX): e-commerce full stack com React e Laravel
 
 <a href="https://cronicax.unaux.com"><img src="https://raw.githubusercontent.com/gui-rubim/Ecommerce-CronicaX/main/docs/loja.webp" width="420" alt="Página inicial da CrônicaX"></a>
 
