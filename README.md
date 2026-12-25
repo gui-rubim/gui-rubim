@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="nome-parado.svg">
-  <img src="nome.svg" width="100%" alt="Guilherme Rubim: front-end, back-end e design">
+  <source media="(prefers-reduced-motion: reduce)" srcset="blocos-parado.svg">
+  <img src="blocos.svg" width="100%" alt="Guilherme Rubim: front-end, back-end e design">
 </picture>
 
 # Oi, eu sou o Guilherme 👋
