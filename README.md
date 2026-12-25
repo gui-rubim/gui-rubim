@@ -3,7 +3,12 @@
   <img src="blocos.svg" width="100%" alt="Guilherme Rubim: front-end, back-end e design">
 </picture>
 
-# Oi, eu sou o Guilherme 👋
+<h3>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="faixa-oi-parado.svg">
+  <img src="faixa-oi.svg" width="100%" height="60" alt="Oi, eu sou o Guilherme">
+</picture>
+</h3>
 
 **Desenvolvedor front-end na [Manghá Agência](https://mangha.com.br) e estudante de Engenharia de Software**<br>
 📍 Cajamar, SP
@@ -17,7 +22,12 @@ Tenho muita curiosidade por agentes de IA e estou sempre buscando novidades na �
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/guilhermerubimvieira/)
 [![E-mail](https://img.shields.io/badge/E--mail-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilhermerubimvieira@gmail.com)
 
-## Projeto
+<h3>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="faixa-projeto-parado.svg">
+  <img src="faixa-projeto.svg" width="100%" height="60" alt="Projeto">
+</picture>
+</h3>
 
 ### [CrônicaX](https://github.com/gui-rubim/Ecommerce-CronicaX): e-commerce full stack com React e Laravel
 
@@ -33,7 +43,12 @@ Resta 1 unidade e duas pessoas compram no mesmo instante: só uma leva. A loja t
 
 **[Abrir a loja](https://cronicax.unaux.com)** (entra com um clique, sem cadastro) · **[Ver o código](https://github.com/gui-rubim/Ecommerce-CronicaX)** · **[Como o estoque funciona](https://github.com/gui-rubim/Ecommerce-CronicaX/blob/main/docs/estoque-e-pagamento.md)**
 
-## Tecnologias
+<h3>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="faixa-tecnologias-parado.svg">
+  <img src="faixa-tecnologias.svg" width="100%" height="60" alt="Tecnologias">
+</picture>
+</h3>
 
 **Front-end**
 
